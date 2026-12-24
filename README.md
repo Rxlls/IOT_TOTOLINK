@@ -2,6 +2,8 @@
 
 > **English** | [中文](README_zh.md)
 
+> **CVE-2026-156211** · VDB-461979
+
 ## Affected Versions
 
 | Version | Verification |
@@ -380,7 +382,7 @@ Remote management is disabled by default, so the default score is `AV:A` / 8.8. 
 
 ## Disclosure Status
 
-**Reported to TOTOLINK by email on 2026-12-04; as of publication (2026-12-05), no vendor response has been received.**
+**Assigned CVE-2026-156211 (VulDB VDB-461979) on 2026-12-21 (https://vuldb.com/vuln/461979). Reported to TOTOLINK by email on 2026-12-04; as of publication no vendor response has been received.**
 
 This document will be updated if the vendor responds.
 
