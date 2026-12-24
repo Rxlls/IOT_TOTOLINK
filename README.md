@@ -384,9 +384,32 @@ Remote management is disabled by default, so the default score is `AV:A` / 8.8. 
 
 ## Disclosure Status
 
-**Assigned CVE-2026-156211 (VulDB VDB-461979) on 2026-12-20 (https://vuldb.com/vuln/461979). Reported to TOTOLINK by email on 2026-12-04; as of publication no vendor response has been received.**
+- **Reported**: disclosed to TOTOLINK (Zioncom) by email on 2026-12-04; as of publication no vendor response has been received.
+- **CVE process**: accepted by VulDB (Submit #1139503) → recorded as VDB-461979 → assigned **CVE-2026-156211** (CWE-287 Improper Authentication).
+- **Timeline**: reported to vendor 2026-12-04 → CVE reserved 2026-12-19 (dateReserved) → published 2026-12-20 (datePublished; NVD ingested ~1 day later).
+- **Scope**: per the CVE record, only **X5000R** `9.1.0cu.2350_B20230313` / `9.1.0cu.2415_B20250515` (not 2089, and not X6000R). **X6000R** is the same `?t=app&p=` bypass reproduced on another model and is outside this CVE's scope.
+- **Scoring**: VulDB/CNA rate this **10.0** (`AV:N`, `S:C`; CVSS:3.1 / 4.0 / v2.0 all 10.0); this document self-rates **8.8** (LAN-only default, `AV:A`) / **9.8** (remote management enabled, `AV:N`, `S:U`). The difference reflects the scope and network-reachability assumptions.
+- **Credits**: finder = 潘荣轩; reporter / analyst = RXPan.
 
 This document will be updated if the vendor responds.
+
+## References
+
+**CVE official**
+- cve.org: https://www.cve.org/CVERecord?id=CVE-2026-156211
+- MITRE CVE JSON: https://cveawg.mitre.org/api/cve/CVE-2026-156211
+- NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-156211
+
+**VulDB**
+- Entry: https://vuldb.com/vuln/461979
+- CTI: https://vuldb.com/vuln/461979/cti
+- Submission #1139503: https://vuldb.com/submit/1139503
+
+**Reproduction and evidence**
+- GitHub repository (X5000R + X6000R reproduction code and evidence): https://github.com/Rxlls/IOT_TOTOLINK
+
+**Vendor**
+- TOTOLINK official site: https://www.totolink.net/
 
 ## Comparison with Public Vulnerabilities
 

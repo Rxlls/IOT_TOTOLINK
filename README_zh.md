@@ -384,9 +384,32 @@ config rule remote
 
 ## 披露状态
 
-**已分配 CVE-2026-156211（VulDB VDB-461979，2026-12-20，https://vuldb.com/vuln/461979）。已于 2026-12-04 通过电子邮件向 TOTOLINK 反馈该漏洞；截至本文发布，尚未收到厂商回复。**
+- **报送**：2026-12-04 通过电子邮件向 TOTOLINK（Zioncom）反馈该漏洞；截至本文发布，尚未收到厂商回复。
+- **CVE 流程**：VulDB 受理（Submit #1139503）→ 收录为 VDB-461979 → 分配 **CVE-2026-156211**（CWE-287 Improper Authentication）。
+- **时间线**：2026-12-04 报厂商 → 2026-12-19 CVE 预留（dateReserved）→ 2026-12-20 正式发布（datePublished；NVD 入库约晚 1 天）。
+- **覆盖范围**：以 CVE 记录为准，仅 **X5000R** `9.1.0cu.2350_B20230313` / `9.1.0cu.2415_B20250515`（不含 2089，也不含 X6000R）。**X6000R** 为同一 `?t=app&p=` 绕过在另一型号上的复现，不在本 CVE 范围内。
+- **评分口径**：官方 VulDB/CNA 评为 **10.0**（`AV:N`、`S:C`，CVSS:3.1 / 4.0 / v2.0 均为 10.0）；本文自评为 **8.8**（默认仅 LAN，`AV:A`）/ **9.8**（开启远程管理，`AV:N`，`S:U`）。差异在于作用域与网络可达性假设。
+- **Credits**：finder = 潘荣轩；reporter / analyst = RXPan。
 
 如厂商回复将更新本文。
+
+## 引用链接
+
+**CVE 官方**
+- cve.org：https://www.cve.org/CVERecord?id=CVE-2026-156211
+- MITRE CVE JSON：https://cveawg.mitre.org/api/cve/CVE-2026-156211
+- NVD：https://nvd.nist.gov/vuln/detail/CVE-2026-156211
+
+**VulDB**
+- 条目：https://vuldb.com/vuln/461979
+- CTI：https://vuldb.com/vuln/461979/cti
+- 提交 #1139503：https://vuldb.com/submit/1139503
+
+**复现与证据**
+- GitHub 仓库（X5000R + X6000R 复现代码与证据）：https://github.com/Rxlls/IOT_TOTOLINK
+
+**厂商**
+- TOTOLINK 官网：https://www.totolink.net/
 
 ## 与公开漏洞区别
 
