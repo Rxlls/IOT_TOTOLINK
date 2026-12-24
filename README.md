@@ -4,6 +4,8 @@
 
 > **CVE-2026-156211** · VDB-461979
 
+> Scope: CVE-2026-156211 covers **X5000R (9.1.0cu.2350 / 9.1.0cu.2415)**. **X6000R** is documented here as the same `?t=app&p=` bypass reproduced on another model (see the "X6000R difference" notes).
+
 ## Affected Versions
 
 | Version | Verification |
@@ -382,7 +384,7 @@ Remote management is disabled by default, so the default score is `AV:A` / 8.8. 
 
 ## Disclosure Status
 
-**Assigned CVE-2026-156211 (VulDB VDB-461979) on 2026-12-21 (https://vuldb.com/vuln/461979). Reported to TOTOLINK by email on 2026-12-04; as of publication no vendor response has been received.**
+**Assigned CVE-2026-156211 (VulDB VDB-461979) on 2026-12-20 (https://vuldb.com/vuln/461979). Reported to TOTOLINK by email on 2026-12-04; as of publication no vendor response has been received.**
 
 This document will be updated if the vendor responds.
 
